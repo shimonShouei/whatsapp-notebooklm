@@ -1,0 +1,3 @@
+flask
+notebooklm-py[browser]
+python-dotenv

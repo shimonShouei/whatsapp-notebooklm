@@ -1,0 +1,8 @@
+.env
+.claude/
+audio_output/
+__pycache__/
+*.pyc
+bot/node_modules/
+bot/.wwebjs_auth/
+bot/.wwebjs_cache/

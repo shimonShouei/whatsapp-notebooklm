@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-notebooklm-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot using whatsapp-web.js that calls Python Flask API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.7.0"
+  }
+}
